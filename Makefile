@@ -1,5 +1,5 @@
 # Project Name — change this for each effect
-TARGET = effect
+TARGET = SoftDrive
 
 # Sources
 CPP_SOURCES = main.cpp hothouse.cpp
